@@ -7,6 +7,6 @@ In this project [docker](https://www.docker.com/) is used to set up the environm
 
  - core: **not avaible yet**.
 
- ### VSCODE studio users:
+ ### VSCODE studio users
 
  In the project there is a `.devcontainer` folder, this folder contains the setup for all the project, so it is possible to use it for both view and core modules. If you are familiar with [dev container](https://code.visualstudio.com/docs/remote/containers) this is, at the moment, the best way to work.
