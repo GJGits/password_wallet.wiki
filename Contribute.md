@@ -10,3 +10,7 @@ In this project [docker](https://www.docker.com/) is used to set up the environm
  ### VSCODE studio users
 
  In the project there is a `.devcontainer` folder, this folder contains the setup for all the project, so it is possible to use it for both view and core modules. If you are familiar with [dev container](https://code.visualstudio.com/docs/remote/containers) this is, at the moment, the best way to work.
+
+## Build app
+
+To build and transform the whole app into a native application the [electron-packager](https://github.com/electron/electron-packager) library has been used. Inside the project it is possible to find a file named `package-app`, this file is a shell script for linux that build the view and the core at once creating by default a folder named `password_wallet-<system name>`. In order to launch the application go into this folder and issue the command: `./password_wallet`.
