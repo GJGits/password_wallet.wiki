@@ -1,4 +1,4 @@
-The app is based on the [Electron framework](https://www.electronjs.org/). The [Node](https://nodejs.org/it/) version used during development is `v16.3.0`.
+The app is based on the [Electron framework](https://www.electronjs.org/). The [Node](https://nodejs.org/it/) version used during development is `v16.3.0`, npm version: `v7.15.1`.
 
 - view: this folder contains the view submodule of this application. This module is based on [Angular](https://angular.io/), the source code is then built and the resulting code is used as the renderer process and view into the Electron app. In the development process the usual commands of Angular are avaible, anyway to build the app use the command `ng build --configuration production --base-href ''` inside the `view` folder.
 
