@@ -4,3 +4,17 @@ The app is based on the [Electron framework](https://www.electronjs.org/). The [
 
 - core: this folder instead contains the main process code.
 
+# View
+
+## NgModules
+
+### not-authenticated
+
+### authenticated
+
+### dummies
+
+### guards
+
+### services
+
